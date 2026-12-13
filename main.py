@@ -1,9 +1,14 @@
 import os
 
-# Payday confidence, then rent: the joke is the speed of the fall
-# and the wallet ending as a museum for receipts.
-# Revised: exposure, noodles, heroic coffee — three beats, one fall.
-LINE = 'Day after payday my wallet went from “we’re rich” to checking whether the bus takes exposure — rent, noodles and one heroic coffee later, it is just a leather museum for receipts.'
+# Wallet-after-payday entry, written for the one-honest-line bounty.
+# Structure: rich on Friday, receipt museum by Saturday night.
+# The bus taking exposure is the detail that sells the fall.
+# Revision: kept the line, tightened the framing above it.
+LINE = (
+    "Day after payday my wallet went from \u201cwe\u2019re rich\u201d to checking "
+    "whether the bus takes exposure \u2014 rent, noodles and one heroic "
+    "coffee later, it is just a leather museum for receipts."
+)
 
 
 def main():
